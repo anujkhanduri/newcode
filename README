@@ -1,0 +1,101 @@
+# 🚀 Anuj Khanduri | Cloud & DevOps Portfolio
+
+Welcome to my personal portfolio website! I'm **Anuj Khanduri**, a Computer Science Engineering undergraduate at Chandigarh University (2027), passionate about Cloud Computing, DevOps, Linux Administration, and Infrastructure Automation.
+
+This portfolio showcases my technical skills, academic background, hands-on projects, and professional journey.
+
+## 🌐 Live Portfolio
+
+**[Visit My Portfolio](https://anujkhanduri.github.io/newcode/)**
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech in Computer Science & Engineering – Chandigarh University
+- 📍 Ambala, Haryana, India
+- ☁️ Interested in Cloud Computing and DevOps Engineering
+- 🐧 Linux and Shell Scripting enthusiast
+- 🚀 Exploring Docker, Kubernetes, AWS, and Terraform
+- 💼 Open to Cloud & DevOps Internship Opportunities
+
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Cloud | AWS |
+| Containers | Docker, Kubernetes |
+| Infrastructure as Code | Terraform, Ansible |
+| CI/CD | Jenkins, GitLab |
+| Operating Systems | Linux |
+| Scripting | Bash / Shell Scripting |
+| Version Control | Git, GitHub |
+| Programming | C, C++ |
+| Web Technologies | HTML, CSS, Bootstrap, JavaScript |
+
+## 📂 Featured Projects
+
+### 1. Automated Linux & Nginx Server Setup
+- Automated Linux server provisioning and Nginx configuration.
+- Used AWS EC2 instances and Bash scripts.
+- Managed firewall rules and version control.
+
+**Technologies:** AWS EC2, Linux, Bash, Git
+
+### 2. DevOps Toolkit: Server Health Monitor & Auto Backup
+- Developed scripts to monitor CPU, memory, and disk usage.
+- Implemented threshold alerts and logging.
+- Automated compressed backups with rotation.
+- Used Docker Compose and Makefile.
+
+**Technologies:** Linux, Shell Scripting, Docker, Git
+
+## 🎨 Portfolio Features
+
+- Modern dark-themed responsive UI.
+- Animated typing effect.
+- Interactive profile section.
+- Technical skills showcase.
+- Education timeline.
+- Featured GitHub projects.
+- Downloadable resume.
+- Contact form with email integration.
+- Responsive navigation for mobile devices.
+
+## 💻 Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5
+- Bootstrap Icons
+- Font Awesome
+- Google Fonts (Inter & JetBrains Mono)
+
+## 📁 Repository Structure
+
+```text
+newcode/
+│
+├── index.html
+├── profile.jpg
+├── Anuj_Khanduri_DevOps_Resume (1).pdf
+└── README.md
+```
+
+## 📬 Contact Me
+
+- **Email:** anujkhanduri05@gmail.com
+- **LinkedIn:** [Anuj Khanduri](https://www.linkedin.com/in/anuj-khanduri-70303928b)
+- **GitHub:** [@Anujfitness](https://github.com/Anujfitness)
+- **Location:** Ambala, Haryana, India
+
+## 📄 Resume
+
+Check out my latest resume:
+
+[Download My Resume](Anuj_Khanduri_DevOps_Resume%20%281%29.pdf)
+
+---
+
+⭐ If you like my portfolio, feel free to explore my repositories and connect with me!
+
+**Built with ❤️ by Anuj Khanduri**
